@@ -1,21 +1,21 @@
 class Devsess < Formula
   desc "Run named groups of dev services from a background daemon"
   homepage "https://devsess.fdarian.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/fdarian/devsess/releases/download/%40devsess%2Fcli%400.1.0/devsess-darwin-arm64.tar.gz"
-    sha256 "7215884957bef25a64b263e17e1e97ac432eb969d984d953fe3ac4c183b54590"
+    url "https://github.com/fdarian/devsess/releases/download/%40devsess%2Fcli%400.2.0/devsess-darwin-arm64.tar.gz"
+    sha256 "dae5825bb8fe89636d7b3e9bf3b01c19406430a1ce090c7121cd0ee4adbc4223"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/fdarian/devsess/releases/download/%40devsess%2Fcli%400.1.0/devsess-linux-arm64.tar.gz"
-      sha256 "338a8e2b5821e6b1fe04aab487bcdc53facab4ac37d0135a451c0dfa68117382"
+      url "https://github.com/fdarian/devsess/releases/download/%40devsess%2Fcli%400.2.0/devsess-linux-arm64.tar.gz"
+      sha256 "64054560289746e6a2c516e65c023e9cc3dde97f04a77a4ad9586a82dc41fc92"
     else
-      url "https://github.com/fdarian/devsess/releases/download/%40devsess%2Fcli%400.1.0/devsess-linux-x64.tar.gz"
-      sha256 "61df70bc0be92af03971850b1acb71cf129959cb7f5aad8bbeba895550ece215"
+      url "https://github.com/fdarian/devsess/releases/download/%40devsess%2Fcli%400.2.0/devsess-linux-x64.tar.gz"
+      sha256 "6475a72070f2fe3a96b03e503d571637b694132e3eb8605aa854f5147193c7fd"
     end
   end
 
