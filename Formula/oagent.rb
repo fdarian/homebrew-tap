@@ -1,25 +1,25 @@
 class Oagent < Formula
   desc "MCP server that exposes ACP-compatible coding agents"
   homepage "https://github.com/fdarian/oagent"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/fdarian/oagent/releases/download/oagent%400.5.0/oagent-darwin-arm64.tar.gz"
-      sha256 "c5181b44aa97645bfaf87328d7167272ea57b2cbcd055746231f671c997fb950"
+      url "https://github.com/fdarian/oagent/releases/download/oagent%400.6.0/oagent-darwin-arm64.tar.gz"
+      sha256 "13d0faa50b331b61d53f1fb64669b2b693243fc7d3be48bc3612464699ad780f"
     else
-      url "https://github.com/fdarian/oagent/releases/download/oagent%400.5.0/oagent-darwin-x64.tar.gz"
-      sha256 "6d901b29c6ce659e8cc05cbb1837ef43e7763ec13690348d87212ffa918f4e57"
+      url "https://github.com/fdarian/oagent/releases/download/oagent%400.6.0/oagent-darwin-x64.tar.gz"
+      sha256 "30bb0f1546b30a5cd25df2c1a469a9fb026120952159e86ac3c4ede61141df02"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/fdarian/oagent/releases/download/oagent%400.5.0/oagent-linux-arm64.tar.gz"
-      sha256 "9ce5841917854ccd4c733bcad9af5208ffd9894ce7a7c97daa19a87168879bc9"
+      url "https://github.com/fdarian/oagent/releases/download/oagent%400.6.0/oagent-linux-arm64.tar.gz"
+      sha256 "00757180ad895d05bf7c180899a1181f75dfd76a3eb51070fbc6085484639c82"
     else
-      url "https://github.com/fdarian/oagent/releases/download/oagent%400.5.0/oagent-linux-x64.tar.gz"
-      sha256 "b90e4faa342a036e52bf2f8e50b6a73ca2f1f27c26a05c9d8e346ba6a2f61d5e"
+      url "https://github.com/fdarian/oagent/releases/download/oagent%400.6.0/oagent-linux-x64.tar.gz"
+      sha256 "e3842af8d6840859b853b800814235766da7c2f9609258cb5d212b96f2d34fa4"
     end
   end
 
